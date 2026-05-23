@@ -1,0 +1,50 @@
+{
+  "model": "EfficientNet-B0 + Faster R-CNN",
+  "best_epoch": 12,
+  "precision": 0.3717082265206246,
+  "recall": 0.7456755493221131,
+  "map50_95": 0.3348633944988251,
+  "map50": 0.5462162494659424,
+  "map75": 0.3368169367313385,
+  "total": 0.3796290931833338,
+  "per_class_pr": {
+    "Normal_RBC": {
+      "precision": 0.5573248407643312,
+      "recall": 0.755939524838013,
+      "tp": 700,
+      "fp": 556,
+      "fn": 226
+    },
+    "Sickle_Cell_Anemia": {
+      "precision": 0.4718875502008032,
+      "recall": 0.793918918918919,
+      "tp": 235,
+      "fp": 263,
+      "fn": 61
+    },
+    "Thalassemia": {
+      "precision": 0.260149783208514,
+      "recall": 0.7197382769901853,
+      "tp": 660,
+      "fp": 1877,
+      "fn": 257
+    }
+  },
+  "params_million": 20.593823,
+  "config": {
+    "model": "EfficientNet-B0 + Faster R-CNN",
+    "backbone": "EfficientNet-B0",
+    "detector": "Faster R-CNN",
+    "img_size": 512,
+    "batch_size": 4,
+    "epochs": 15,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "optimizer": "AdamW",
+    "selection_metric": "total = P*0.1 + R*0.1 + mAP50-95*0.8",
+    "score_thr_for_pr": 0.25,
+    "iou_thr_for_pr": 0.5,
+    "num_classes_with_background": 4,
+    "pretrained_backbone": true
+  }
+}

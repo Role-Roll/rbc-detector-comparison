@@ -1,0 +1,4 @@
+Model,Params(M),Best Epoch,Precision,Recall,mAP50-95,mAP50,mAP75,Total
+ConvNeXt-Tiny + Faster R-CNN,45.06,7,0.3036,0.7583,0.3284,0.5405,0.3351,0.3689
+EfficientNet-B0 + Faster R-CNN,20.59,12,0.3717,0.7457,0.3349,0.5462,0.3368,0.3796
+MobileNetV3-Large + Faster R-CNN,20.13,15,0.386,0.7279,0.3387,0.5514,0.3419,0.3824

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data
+data/*
+!data/README.md
+*.zip
+*.tar
+*.tar.gz
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/*
+!checkpoints/README.md
+
+# Kaggle / outputs
+/kaggle/
+working/
+wandb/
+runs/
+
+# OS
+.DS_Store
