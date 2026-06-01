@@ -1,0 +1,2 @@
+model_key,display_name,params_M,best_epoch,official_score,macro_precision,macro_recall,mAP50,mAP50_95,sickle_recall,platelets_recall,infer_time_ms_per_img,checkpoint
+mobilenet_v3_large,FasterRCNN-MobileNetV3-Large-FPN,20.140637,28,0.7361943470163034,0.8216883668732176,0.947930369555685,0.9267579913139343,0.6990405917167664,0.9105691056910569,0.9807692307692307,24.14216991504224,/kaggle/working/blood_cell_mobilenet_v3_official/best_mobilenet_v3_large.pth
